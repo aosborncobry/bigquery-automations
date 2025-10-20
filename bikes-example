@@ -1,0 +1,1 @@
+curl -sL https://raw.githubusercontent.com/aosborncobry/bigquery-automations/refs/heads/main/bikes.sql | bq query --use_legacy_sql=false
